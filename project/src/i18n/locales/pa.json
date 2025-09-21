@@ -1,0 +1,100 @@
+{
+  "app": {
+    "name": "ਮੈਡੀਟੈਕ",
+    "tagline": "ਸਾਰਿਆਂ ਲਈ ਸਿਹਤ ਸੇਵਾ"
+  },
+  "navigation": {
+    "home": "ਘਰ",
+    "appointments": "ਮੁਲਾਕਾਤਾਂ",
+    "profile": "ਪ੍ਰੋਫਾਇਲ",
+    "emergency": "ਐਮਰਜੈਂਸੀ",
+    "logout": "ਲਾਗ ਆਉਟ"
+  },
+  "auth": {
+    "login": "ਲਾਗਇਨ",
+    "signup": "ਸਾਇਨ ਅਪ",
+    "email": "ਈਮੇਲ ਪਤਾ",
+    "password": "ਪਾਸਵਰਡ",
+    "role": "ਭੂਮਿਕਾ ਚੁਣੋ",
+    "name": "ਪੂਰਾ ਨਾਮ",
+    "phone": "ਫੋਨ ਨੰਬਰ",
+    "language": "ਪਸੰਦੀਦਾ ਭਾਸ਼ਾ"
+  },
+  "roles": {
+    "patient": "ਮਰੀਜ਼",
+    "doctor": "ਡਾਕਟਰ",
+    "health_worker": "ਸਿਹਤ ਕਰਮਚਾਰੀ",
+    "pharmacist": "ਫਾਰਮਾਸਿਸਟ"
+  },
+  "patient": {
+    "dashboard": "ਮਰੀਜ਼ ਡੈਸ਼ਬੋਰਡ",
+    "bookAppointment": "ਮੁਲਾਕਾਤ ਬੁੱਕ ਕਰੋ",
+    "aiChatbot": "AI ਸਿਹਤ ਸਹਾਇਕ",
+    "medicalHistory": "ਮੈਡੀਕਲ ਇਤਿਹਾਸ",
+    "prescriptions": "ਮੇਰੀਆਂ ਦਵਾਈਆਂ",
+    "emergency": "ਐਮਰਜੈਂਸੀ ਦੇਖਭਾਲ"
+  },
+  "doctor": {
+    "dashboard": "ਡਾਕਟਰ ਡੈਸ਼ਬੋਰਡ",
+    "patientQueue": "ਮਰੀਜ਼ਾਂ ਦੀ ਕਤਾਰ",
+    "consultations": "ਵੀਡੀਓ ਸਲਾਹ",
+    "prescriptions": "ਨੁਸਖਾ ਲਿਖੋ",
+    "reports": "ਮੈਡੀਕਲ ਰਿਪੋਰਟਾਂ"
+  },
+  "healthWorker": {
+    "dashboard": "ਸਿਹਤ ਕਰਮਚਾਰੀ ਡੈਸ਼ਬੋਰਡ",
+    "registerPatient": "ਮਰੀਜ਼ ਰਜਿਸਟਰ ਕਰੋ",
+    "manageQueue": "ਕਤਾਰ ਪ੍ਰਬੰਧਨ",
+    "emergency": "ਐਮਰਜੈਂਸੀ ਜਵਾਬ",
+    "reports": "ਸਿਹਤ ਰਿਪੋਰਟਾਂ"
+  },
+  "pharmacist": {
+    "dashboard": "ਫਾਰਮਾਸਿਸਟ ਡੈਸ਼ਬੋਰਡ",
+    "verifyPrescription": "ਨੁਸਖਾ ਜਾਂਚੋ",
+    "inventory": "ਦਵਾਈ ਸਟਾਕ",
+    "dispensing": "ਦਵਾਈ ਵੰਡਣਾ",
+    "notifications": "ਮਰੀਜ਼ ਸੂਚਨਾਵਾਂ"
+  },
+  "voice": {
+    "listening": "ਸੁਣ ਰਿਹਾ ਹੈ...",
+    "speak": "ਹੁਣ ਬੋਲੋ",
+    "voiceCommand": "ਆਵਾਜ਼ ਕਮਾਂਡ",
+    "tryAgain": "ਸਮਝ ਨਹੀਂ ਆਇਆ। ਕਿਰਪਾ ਕਰਕੇ ਦੋਬਾਰਾ ਕੋਸ਼ਿਸ਼ ਕਰੋ।",
+    "voiceHelp": "'ਮੁਲਾਕਾਤ ਬੁੱਕ ਕਰੋ' ਜਾਂ 'ਦਵਾਈਆਂ ਦਿਖਾਓ' ਵਰਗੇ ਕਮਾਂਡ ਬੋਲੋ"
+  },
+  "common": {
+    "loading": "ਲੋਡ ਹੋ ਰਿਹਾ ਹੈ...",
+    "save": "ਸੇਵ ਕਰੋ",
+    "cancel": "ਰੱਦ ਕਰੋ",
+    "confirm": "ਪੁਸ਼ਟੀ ਕਰੋ",
+    "back": "ਵਾਪਸ",
+    "next": "ਅਗਲਾ",
+    "submit": "ਜਮ੍ਹਾ ਕਰੋ",
+    "search": "ਖੋਜੋ",
+    "filter": "ਫਿਲਟਰ",
+    "selectRole": "ਆਪਣੀ ਭੂਮਿਕਾ ਚੁਣੋ",
+    "continueAs": "ਦੇ ਰੂਪ ਵਿੱਚ ਜਾਰੀ ਰੱਖੋ"
+  },
+  "ivr": {
+    "welcome": "ਮੈਡੀਟੈਕ IVR ਸਿਸਟਮ ਵਿੱਚ ਤੁਹਾਡਾ ਸਵਾਗਤ ਹੈ",
+    "selectLanguage": "ਅੰਗਰੇਜ਼ੀ ਲਈ 1, ਹਿੰਦੀ ਲਈ 2, ਤਮਿਲ ਲਈ 3, ਮਲਿਆਲਮ ਲਈ 4, ਪੰਜਾਬੀ ਲਈ 5 ਦਬਾਓ",
+    "bookAppointment": "ਮੁਲਾਕਾਤ ਬੁੱਕ ਕਰਨ ਲਈ 1 ਦਬਾਓ",
+    "checkPrescription": "ਦਵਾਈ ਦੀ ਸਥਿਤੀ ਜਾਂਚਣ ਲਈ 2 ਦਬਾਓ",
+    "emergency": "ਐਮਰਜੈਂਸੀ ਲਈ 9 ਦਬਾਓ",
+    "confirmBooking": "ਪੁਸ਼ਟੀ ਲਈ 1, ਦੁਬਾਰਾ ਸ਼ੈਡਿਊਲ ਲਈ 2 ਦਬਾਓ",
+    "thankYou": "ਮੈਡੀਟੈਕ ਸੇਵਾਵਾਂ ਦੀ ਵਰਤੋਂ ਕਰਨ ਲਈ ਧੰਨਵਾਦ"
+  },
+  "ai": {
+    "chatbot": "AI ਸਿਹਤ ਸਹਾਇਕ",
+    "placeholder": "ਆਪਣੀਆਂ ਸਿਹਤ ਸੰਬੰਧੀ ਚਿੰਤਾਵਾਂ ਬਾਰੇ ਪੁੱਛੋ...",
+    "thinking": "AI ਸੋਚ ਰਿਹਾ ਹੈ...",
+    "error": "ਮਾਫ਼ ਕਰਨਾ, ਮੈਂ ਤੁਹਾਡੀ ਬੇਨਤੀ ਨੂੰ ਪ੍ਰੋਸੈਸ ਨਹੀਂ ਕਰ ਸਕਿਆ। ਕਿਰਪਾ ਕਰਕੇ ਦੁਬਾਰਾ ਕੋਸ਼ਿਸ਼ ਕਰੋ।"
+  },
+  "languages": {
+    "en": "English",
+    "hi": "हिंदी",
+    "ta": "தமிழ்",
+    "ml": "മലയാളം",
+    "pa": "ਪੰਜਾਬੀ"
+  }
+}

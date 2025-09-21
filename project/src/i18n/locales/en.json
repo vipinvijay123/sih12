@@ -1,0 +1,100 @@
+{
+  "app": {
+    "name": "MediTech",
+    "tagline": "Healthcare for Everyone"
+  },
+  "navigation": {
+    "home": "Home",
+    "appointments": "Appointments",
+    "profile": "Profile",
+    "emergency": "Emergency",
+    "logout": "Logout"
+  },
+  "auth": {
+    "login": "Login",
+    "signup": "Sign Up",
+    "email": "Email Address",
+    "password": "Password",
+    "role": "Select Role",
+    "name": "Full Name",
+    "phone": "Phone Number",
+    "language": "Preferred Language"
+  },
+  "roles": {
+    "patient": "Patient",
+    "doctor": "Doctor",
+    "health_worker": "Health Worker",
+    "pharmacist": "Pharmacist"
+  },
+  "patient": {
+    "dashboard": "Patient Dashboard",
+    "bookAppointment": "Book Appointment",
+    "aiChatbot": "AI Health Assistant",
+    "medicalHistory": "Medical History",
+    "prescriptions": "My Prescriptions",
+    "emergency": "Emergency Care"
+  },
+  "doctor": {
+    "dashboard": "Doctor Dashboard",
+    "patientQueue": "Patient Queue",
+    "consultations": "Video Consultations",
+    "prescriptions": "Write Prescriptions",
+    "reports": "Medical Reports"
+  },
+  "healthWorker": {
+    "dashboard": "Health Worker Dashboard",
+    "registerPatient": "Register Patient",
+    "manageQueue": "Manage Queue",
+    "emergency": "Emergency Response",
+    "reports": "Health Reports"
+  },
+  "pharmacist": {
+    "dashboard": "Pharmacist Dashboard",
+    "verifyPrescription": "Verify Prescriptions",
+    "inventory": "Medicine Inventory",
+    "dispensing": "Dispensing",
+    "notifications": "Patient Notifications"
+  },
+  "voice": {
+    "listening": "Listening...",
+    "speak": "Speak now",
+    "voiceCommand": "Voice Command",
+    "tryAgain": "Didn't catch that. Please try again.",
+    "voiceHelp": "Say commands like 'book appointment' or 'show prescriptions'"
+  },
+  "common": {
+    "loading": "Loading...",
+    "save": "Save",
+    "cancel": "Cancel",
+    "confirm": "Confirm",
+    "back": "Back",
+    "next": "Next",
+    "submit": "Submit",
+    "search": "Search",
+    "filter": "Filter",
+    "selectRole": "Select Your Role",
+    "continueAs": "Continue as"
+  },
+  "ivr": {
+    "welcome": "Welcome to MediTech IVR system",
+    "selectLanguage": "Press 1 for English, 2 for Hindi, 3 for Tamil, 4 for Malayalam, 5 for Punjabi",
+    "bookAppointment": "Press 1 to book appointment",
+    "checkPrescription": "Press 2 to check prescription status",
+    "emergency": "Press 9 for emergency",
+    "confirmBooking": "Press 1 to confirm, 2 to reschedule",
+    "thankYou": "Thank you for using MediTech services"
+  },
+  "ai": {
+    "chatbot": "AI Health Assistant",
+    "placeholder": "Ask me about your health concerns...",
+    "thinking": "AI is thinking...",
+    "error": "Sorry, I couldn't process your request. Please try again."
+  },
+  "languages": {
+    "en": "English",
+    "hi": "हिंदी",
+    "ta": "தமிழ்",
+    "ml": "മലയാളം",
+    "pa": "ਪੰਜਾਬੀ"
+  }
+}
