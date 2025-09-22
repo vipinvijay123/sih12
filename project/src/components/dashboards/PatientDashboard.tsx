@@ -23,6 +23,16 @@ const PatientDashboard: React.FC<PatientDashboardProps> = ({ user }) => {
   const [showPrescriptions, setShowPrescriptions] = React.useState(false);
   const [showUSSD, setShowUSSD] = React.useState(false);
 
+  const [selectedMedicine, setSelectedMedicine] = React.useState(null);
+  const [buyMedicine, setBuyMedicine] = React.useState(false);
+  const [medicines, setMedicines] = React.useState([]);
+
+  const voiceCommands: VoiceCommand[] = [
+<<<<<<< REPLACE
+  const [selectedMedicine, setSelectedMedicine] = React.useState(null);
+  const [buyMedicine, setBuyMedicine] = React.useState(false);
+  const [medicines, setMedicines] = React.useState([]);
+
   const voiceCommands: VoiceCommand[] = [
     {
       command: t('patient.bookAppointment'),
